@@ -1,8 +1,8 @@
-# Decoy
+# Project-ReCon
 
 <img width="2100" height="782" alt="image" src="https://github.com/user-attachments/assets/28c46390-7340-4d69-9616-259e0cfc7b8f" />
 
-[Decoy] and PhishGuard 360 were my attempt at building a NLP based security agent (Reverse Social Engineering) that behaves well in an actual Gmail workflow and Vapi workflow, not just in isolated not[...] 
+Project-Recon was my attempt at building a NLP based security agent (Reverse Social Engineering) that behaves well in an actual Gmail workflow and Vapi workflow, not just in isolated not[...] 
 
 The first layer is deterministic and fast. It checks for known phishing patterns, sender and domain risk signals, and high-risk linguistic combinations. You can view it as a weighted rule score over b[...] 
 
