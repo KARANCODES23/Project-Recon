@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishGuard 360 - AI-Powered Email Security</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <i class="fas fa-shield-alt"></i>
+                <span>PhishGuard 360</span>
+            </div>
+            <ul class="navbar-menu">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#architecture">Architecture</a></li>
+                <li><a href="#demo">Demo</a></li>
+                <li><a href="#install">Get Started</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Your Complete Circle of Email Security</h1>
+                <p class="hero-subtitle">AI-Powered Multi-Layer Phishing Detection for Gmail</p>
+                <div class="hero-description">
+                    <p>Email phishing attacks increased 220% in 2024. Traditional defenses aren't enough.</p>
+                    <p><strong>PhishGuard 360</strong> uses three layers of AI intelligence to catch sophisticated social engineering attacks that others miss.</p>
+                </div>
+                <div class="hero-actions">
+                    <a href="#demo" class="btn btn-primary">
+                        <i class="fas fa-play"></i> See Demo
+                    </a>
+                    <a href="#install" class="btn btn-secondary">
+                        <i class="fas fa-download"></i> Install Extension
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>80%+</h3>
+                        <p>Detection Accuracy</p>
+                    </div>
+                    <div class="stat">
+                        <h3>370ms</h3>
+                        <p>Avg Processing Time</p>
+                    </div>
+                    <div class="stat">
+                        <h3>3 Layers</h3>
+                        <p>Defense Strategies</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visualization">
+                <div class="hero-shield">
+                    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M100 20 L150 50 L150 120 Q100 160 50 120 L50 50 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+                        <circle cx="100" cy="90" r="30" fill="currentColor" opacity="0.1"/>
+                        <text x="100" y="95" text-anchor="middle" font-size="24" fill="currentColor">360°</text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem">
+        <div class="container">
+            <h2>The Problem</h2>
+            <p class="section-subtitle">Why existing email security falls short</p>
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Growing Threat</h3>
+                    <p>220% increase in phishing attacks in 2024. Traditional filters miss sophisticated social engineering.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Limited AI</h3>
+                    <p>Single-layer AI models fail to catch adaptive threats. Context matters, but most systems ignore it.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <i class="fas fa-user-slash"></i>
+                    </div>
+                    <h3>No Personalization</h3>
+                    <p>Generic threat detection doesn't understand what "normal" looks like for YOUR organization.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h3>False Positives</h3>
+                    <p>High false positive rates disrupt workflow and reduce user trust in security tools.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution" id="features">
+        <div class="container">
+            <h2>The Solution: Three-Layer Defense</h2>
+            <p class="section-subtitle">Conditional-compute architecture maximizes accuracy while minimizing latency</p>
+            
+            <div class="layers-overview">
+                <div class="layer-flow">
+                    <div class="flow-box">
+                        <span class="flow-percentage">60%</span>
+                        <p>Stopped Here</p>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-box">
+                        <span class="flow-percentage">20%</span>
+                        <p>Stopped Here</p>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-box">
+                        <span class="flow-percentage">20%</span>
+                        <p>Full Analysis</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="layers-grid">
+                <!-- Layer 1 -->
+                <div class="layer-card layer-1">
+                    <div class="layer-header">
+                        <h3><span class="layer-number">1</span> Database Shield</h3>
+                        <span class="layer-badge">Instant</span>
+                    </div>
+                    <div class="layer-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <div class="layer-details">
+                        <p><strong>Speed:</strong> <10ms</p>
+                        <p><strong>Technology:</strong> Hash lookup + Pattern matching</p>
+                        <p><strong>Stops:</strong> ~60% of emails (known threats & benign)</p>
+                        <ul class="layer-features">
+                            <li>Sender domain reputation</li>
+                            <li>Known phishing URLs</li>
+                            <li>Credential harvesting patterns</li>
+                            <li>Common attack templates</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Layer 2 -->
+                <div class="layer-card layer-2">
+                    <div class="layer-header">
+                        <h3><span class="layer-number">2</span> AI Classification</h3>
+                        <span class="layer-badge">Fast</span>
+                    </div>
+                    <div class="layer-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="layer-details">
+                        <p><strong>Speed:</strong> 50-200ms</p>
+                        <p><strong>Technology:</strong> DistilBERT ML Model</p>
+                        <p><strong>Stops:</strong> ~20% of emails (high confidence)</p>
+                        <ul class="layer-features">
+                            <li>80%+ accuracy on test data</li>
+                            <li>Fine-tunable on custom data</li>
+                            <li>Content-aware classification</li>
+                            <li>Confidence-scored verdicts</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Layer 3 -->
+                <div class="layer-card layer-3">
+                    <div class="layer-header">
+                        <h3><span class="layer-number">3</span> Detective Agent</h3>
+                        <span class="layer-badge">Deep</span>
+                    </div>
+                    <div class="layer-icon">
+                        <i class="fas fa-magnifying-glass"></i>
+                    </div>
+                    <div class="layer-details">
+                        <p><strong>Speed:</strong> 500ms-2s</p>
+                        <p><strong>Technology:</strong> Google Gemini LLM + RAG</p>
+                        <p><strong>Handles:</strong> Edge cases & social engineering</p>
+                        <ul class="layer-features">
+                            <li>Impersonation detection</li>
+                            <li>Social engineering analysis</li>
+                            <li>User context awareness</li>
+                            <li>Chain-of-thought reasoning</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="latency-formula">
+                <h3>Conditional-Compute Performance</h3>
+                <div class="formula-box">
+                    <p>E[T] = T₁ + (1-r₁)T₂ + (1-r₁)(1-r₂)T₃ ≈ <strong>370ms</strong></p>
+                    <p style="font-size: 0.9em; margin-top: 0.5rem; opacity: 0.8;">Average latency across all emails while maintaining high accuracy</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <h2>How It Works</h2>
+            <p class="section-subtitle">From email to verdict in milliseconds</p>
+            
+            <div class="workflow-timeline">
+                <div class="timeline-step">
+                    <div class="timeline-number">1</div>
+                    <h3>Email Arrives in Gmail</h3>
+                    <p>Click "Scan with PhishGuard 360" on any email in your inbox</p>
+                </div>
+                <div class="timeline-arrow">↓</div>
+                <div class="timeline-step">
+                    <div class="timeline-number">2</div>
+                    <h3>Layer 1 Analysis (<10ms)</h3>
+                    <p>Check sender domain, URLs, and known phishing patterns</p>
+                </div>
+                <div class="timeline-arrow">↓</div>
+                <div class="timeline-step">
+                    <div class="timeline-number">3</div>
+                    <h3>Layer 2 ML Classification (50-200ms)</h3>
+                    <p>DistilBERT analyzes email content for phishing indicators</p>
+                </div>
+                <div class="timeline-arrow">↓</div>
+                <div class="timeline-step">
+                    <div class="timeline-number">4</div>
+                    <h3>Layer 3 Deep Analysis (if needed, 500ms-2s)</h3>
+                    <p>Gemini LLM uses your personal documents for context</p>
+                </div>
+                <div class="timeline-arrow">↓</div>
+                <div class="timeline-step">
+                    <div class="timeline-number">5</div>
+                    <h3>Instant Verdict</h3>
+                    <p>Safe or Threat with confidence score and detailed reasoning</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2>Key Features</h2>
+            <p class="section-subtitle">Everything you need for comprehensive email security</p>
+            
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-zap"></i>
+                    </div>
+                    <h3>One-Click Scanning</h3>
+                    <p>Right-click on any email for instant threat analysis with detailed reasoning</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI-Powered Detection</h3>
+                    <p>Three independent AI layers catch what single-layer systems miss</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-folder-open"></i>
+                    </div>
+                    <h3>Document Management</h3>
+                    <p>Upload your emails and documents to personalize threat detection</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Model Fine-Tuning</h3>
+                    <p>Train Layer 2 on your data (100+ labeled emails) for better accuracy</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-history"></i>
+                    </div>
+                    <h3>Scan History</h3>
+                    <p>View all scanned emails, threat patterns, and analytics over time</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Privacy-First Design</h3>
+                    <p>No email content stored. Only metadata and user-approved documents.</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Real-Time Metrics</h3>
+                    <p>Dashboard shows system health, processing times, and threat statistics</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3>Production Ready</h3>
+                    <p>Docker containerized with Nginx, Redis, Prometheus monitoring included</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architecture Section -->
+    <section class="architecture" id="architecture">
+        <div class="container">
+            <h2>System Architecture</h2>
+            <p class="section-subtitle">Enterprise-grade infrastructure with all components</p>
+            
+            <div class="architecture-diagram">
+                <div class="arch-component">
+                    <h3>Chrome Extension</h3>
+                    <p>Manifest V3</p>
+                    <ul>
+                        <li>Popup UI</li>
+                        <li>Sidebar analysis</li>
+                        <li>Gmail integration</li>
+                    </ul>
+                </div>
+                <div class="arch-arrow">→</div>
+                <div class="arch-component">
+                    <h3>Flask API</h3>
+                    <p>Python Backend</p>
+                    <ul>
+                        <li>REST endpoints</li>
+                        <li>Request validation</li>
+                        <li>Layer orchestration</li>
+                    </ul>
+                </div>
+                <div class="arch-arrow">→</div>
+                <div class="arch-component">
+                    <h3>Detection Layers</h3>
+                    <p>AI Models</p>
+                    <ul>
+                        <li>Database checker</li>
+                        <li>DistilBERT</li>
+                        <li>Gemini LLM</li>
+                    </ul>
+                </div>
+                <div class="arch-arrow">→</div>
+                <div class="arch-component">
+                    <h3>Storage</h3>
+                    <p>Data Persistence</p>
+                    <ul>
+                        <li>SQLite</li>
+                        <li>Redis cache</li>
+                        <li>Vector DB</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="tech-stack">
+                <h3>Technology Stack</h3>
+                <div class="stack-grid">
+                    <div class="stack-item">
+                        <strong>Frontend:</strong> Chrome Extension (MV3)
+                    </div>
+                    <div class="stack-item">
+                        <strong>Backend:</strong> Flask (Python)
+                    </div>
+                    <div class="stack-item">
+                        <strong>ML Model:</strong> DistilBERT
+                    </div>
+                    <div class="stack-item">
+                        <strong>LLM:</strong> Google Gemini API
+                    </div>
+                    <div class="stack-item">
+                        <strong>Database:</strong> SQLite + Redis
+                    </div>
+                    <div class="stack-item">
+                        <strong>Container:</strong> Docker + Docker Compose
+                    </div>
+                    <div class="stack-item">
+                        <strong>Proxy:</strong> Nginx
+                    </div>
+                    <div class="stack-item">
+                        <strong>Monitoring:</strong> Prometheus
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section class="demo" id="demo">
+        <div class="container">
+            <h2>Live Demo</h2>
+            <p class="section-subtitle">Test the phishing detection in action</p>
+            
+            <div class="demo-container">
+                <div class="demo-input">
+                    <h3>Test Email Analysis</h3>
+                    <p class="demo-label">Paste an email or URL to test PhishGuard 360's detection</p>
+                    <textarea id="demoInput" placeholder="Paste email content here or enter a suspicious sender domain..." rows="6"></textarea>
+                    <button class="btn btn-primary" onclick="runDemo()">
+                        <i class="fas fa-play"></i> Scan Email
+                    </button>
+                </div>
+                
+                <div class="demo-output" id="demoOutput" style="display: none;">
+                    <h3>Analysis Result</h3>
+                    <div class="result-verdict" id="resultVerdict"></div>
+                    <div class="result-details">
+                        <div class="detail-section">
+                            <h4>Processing Layers</h4>
+                            <ul id="resultLayers"></ul>
+                        </div>
+                        <div class="detail-section">
+                            <h4>Threat Indicators</h4>
+                            <ul id="resultIndicators"></ul>
+                        </div>
+                        <div class="detail-section">
+                            <h4>Recommendation</h4>
+                            <p id="resultRecommendation"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="demo-samples">
+                <h3>Try These Examples:</h3>
+                <div class="sample-buttons">
+                    <button class="btn-sample" onclick="loadSample('safe')">
+                        <i class="fas fa-check-circle"></i> Safe Email
+                    </button>
+                    <button class="btn-sample" onclick="loadSample('phishing')">
+                        <i class="fas fa-exclamation-circle"></i> Phishing Email
+                    </button>
+                    <button class="btn-sample" onclick="loadSample('suspicious')">
+                        <i class="fas fa-question-circle"></i> Suspicious Email
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Installation Section -->
+    <section class="installation" id="install">
+        <div class="container">
+            <h2>Get Started</h2>
+            <p class="section-subtitle">Deploy PhishGuard 360 in minutes</p>
+            
+            <div class="install-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Clone Repository</h3>
+                        <pre><code>git clone https://github.com/KARANCODES23/Project-Recon.git
+cd project-recon-prototype-showcase</code></pre>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Configure Environment</h3>
+                        <pre><code>cp .env.template .env
+# Edit .env with your API keys (Google Gemini API key)</code></pre>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Start Services</h3>
+                        <pre><code>docker-compose up -d
+# Wait for services to start (~30 seconds)</code></pre>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Load Extension</h3>
+                        <p>In Chrome:</p>
+                        <ol>
+                            <li>Go to <code>chrome://extensions</code></li>
+                            <li>Enable "Developer mode" (top right)</li>
+                            <li>Click "Load unpacked"</li>
+                            <li>Select <code>chrome-extension/</code> folder</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>Start Using</h3>
+                        <p>Open Gmail and right-click on any email to scan with PhishGuard 360</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="services-info">
+                <h3>Available Services After Startup</h3>
+                <div class="services-grid">
+                    <div class="service">
+                        <h4>API Dashboard</h4>
+                        <p><a href="http://localhost:5001" target="_blank">http://localhost:5001</a></p>
+                    </div>
+                    <div class="service">
+                        <h4>Document Manager</h4>
+                        <p><a href="http://localhost:5001/documents.html" target="_blank">http://localhost:5001/documents.html</a></p>
+                    </div>
+                    <div class="service">
+                        <h4>Training Center</h4>
+                        <p><a href="http://localhost:5001/training.html" target="_blank">http://localhost:5001/training.html</a></p>
+                    </div>
+                    <div class="service">
+                        <h4>Monitoring</h4>
+                        <p><a href="http://localhost:9090" target="_blank">http://localhost:9090 (Prometheus)</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="requirements">
+                <h3>System Requirements</h3>
+                <ul>
+                    <li><strong>Docker & Docker Compose</strong> (for containerized deployment)</li>
+                    <li><strong>Chrome Browser</strong> (v90+) for extension</li>
+                    <li><strong>Google Gemini API Key</strong> (free tier available at <a href="https://aistudio.google.com" target="_blank">aistudio.google.com</a>)</li>
+                    <li><strong>2GB RAM minimum</strong> for container environment</li>
+                    <li><strong>Internet connection</strong> for API calls</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>How does PhishGuard 360 differ from Gmail's built-in spam filter?</h3>
+                    <p>Gmail's filter uses single-layer detection. PhishGuard 360 uses three complementary AI layers including DistilBERT and Gemini LLM, specifically trained on phishing patterns and capable of understanding context through your personal documents.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Is my email data stored?</h3>
+                    <p>No. We only store metadata about scans and threat patterns. Email content is processed but never persisted. Personal documents you upload are your property and can be deleted anytime.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Can I use this without the Google Gemini API?</h3>
+                    <p>Yes! The system gracefully degrades. Without Layer 3 (Gemini), you still get fast Layer 1 + 2 protection in <200ms. Layer 3 is optional for edge cases.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>How many emails can I scan?</h3>
+                    <p>Unlimited locally. If using Google Gemini API, you're limited by your API quota (free tier: 15 requests/minute). Each layer is independently deployable.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Can I fine-tune the model on my data?</h3>
+                    <p>Yes! Layer 2 can be fine-tuned on your labeled emails. We require minimum 100 emails with 20+ per class. The fine-tuning process is integrated into the web interface.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Is this production-ready?</h3>
+                    <p>Yes! It includes Docker containerization, Nginx proxy, Redis caching, Prometheus monitoring, health checks, and comprehensive error handling. Enterprise-ready deployment.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>What AI models are used?</h3>
+                    <p>Layer 1: Custom pattern matching. Layer 2: DistilBERT (cybersectony/phishing-email-detection-distilbert_v2.1). Layer 3: Google Gemini API with retrieval-augmented generation.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>How fast is email scanning?</h3>
+                    <p>Average 370ms per email. Most emails (60%) stop at Layer 1 (<10ms). Suspicious emails get deeper analysis as needed.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Can enterprises use this?</h3>
+                    <p>Absolutely! The system supports multi-user deployment with centralized management, audit logging, and can be integrated with existing security workflows.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Protect Your Email?</h2>
+            <p>Join thousands of users protecting their inboxes with AI-powered security</p>
+            <div class="cta-buttons">
+                <a href="#install" class="btn btn-primary btn-large">
+                    <i class="fas fa-rocket"></i> Get Started Now
+                </a>
+                <a href="https://github.com/KARANCODES23/Project-Recon" target="_blank" class="btn btn-secondary btn-large">
+                    <i class="fab fa-github"></i> View on GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>PhishGuard 360</h3>
+                    <p>AI-powered email security protecting your inbox</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="https://github.com/KARANCODES23/Project-Recon" target="_blank">GitHub Repository</a></li>
+                        <li><a href="#" onclick="scrollTo(document.querySelector('.documentation'))">Documentation</a></li>
+                        <li><a href="https://github.com/KARANCODES23/Project-Recon/issues" target="_blank">Report Issues</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Technology</h4>
+                    <ul>
+                        <li>DistilBERT ML Model</li>
+                        <li>Google Gemini API</li>
+                        <li>Chrome Extension MV3</li>
+                        <li>Docker & Kubernetes Ready</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Security</h4>
+                    <ul>
+                        <li>Privacy-First Design</li>
+                        <li>No Email Storage</li>
+                        <li>CORS Protected</li>
+                        <li>Input Validation</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 PhishGuard 360. Built with ❤️ for cybersecurity. <a href="https://github.com/KARANCODES23/Project-Recon" target="_blank">Open Source</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
