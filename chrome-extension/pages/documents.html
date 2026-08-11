@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishGuard 360 - Document Management</title>
+
+    <!-- Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <link rel="stylesheet" href="documents.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-title">
+                <img src="../assets/logo.png" class="logo-img" alt="PhishGuard 360">
+                <div>
+                    <h1>Document Management</h1>
+                    <p>Add personal documents to enhance RAG-based threat detection</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="content">
+            <!-- Navigation -->
+            <div class="navigation">
+                <button class="btn btn-secondary nav-btn" onclick="goToDashboard()">
+                    <span class="material-icons">dashboard</span> Dashboard
+                </button>
+                <button class="btn btn-secondary nav-btn" onclick="goToProfile()">
+                    <span class="material-icons">person</span> Profile
+                </button>
+                <button class="btn btn-secondary nav-btn" onclick="goToTraining()">
+                    <span class="material-icons">model_training</span> Model Training
+                </button>
+            </div>
+
+            <!-- Status Message -->
+            <div id="statusMessage" class="status-message"></div>
+
+            <!-- RAG Statistics -->
+            <div class="section">
+                <h2>
+                    <span class="material-icons">analytics</span>
+                    RAG Database Status
+                </h2>
+                <div class="stats-grid" id="ragStats">
+                    <div class="stat-card">
+                        <div class="stat-value" id="totalDocuments">-</div>
+                        <div class="stat-label">Total Documents</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="totalUsers">-</div>
+                        <div class="stat-label">Active Users</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="totalScans">-</div>
+                        <div class="stat-label">Scans Performed</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="threatsDetected">-</div>
+                        <div class="stat-label">Threats Detected</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Upload New Document -->
+            <div class="section">
+                <h2>
+                    <span class="material-icons">upload_file</span>
+                    Add New Document
+                </h2>
+                
+                <div class="upload-area" id="uploadArea" onclick="document.getElementById('fileInput').click()">
+                    <div class="upload-icon">
+                        <span class="material-icons" style="font-size: 48px;">upload_file</span>
+                    </div>
+                    <div class="upload-text">Click to upload or drag and drop</div>
+                    <div class="upload-subtext">Support for text files, PDFs, and documents</div>
+                    <input type="file" id="fileInput" style="display: none;" accept=".txt,.pdf,.doc,.docx">
+                </div>
+
+                <form id="documentForm">
+                    <div class="form-group">
+                        <label for="documentName">Document Name:</label>
+                        <input type="text" id="documentName" placeholder="Enter document name..." required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="documentType">Document Type:</label>
+                        <select id="documentType">
+                            <option value="text">Text Document</option>
+                            <option value="email">Email Archive</option>
+                            <option value="policy">Security Policy</option>
+                            <option value="contact">Contact Information</option>
+                            <option value="organization">Organization Info</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="documentContent">Document Content:</label>
+                        <textarea id="documentContent" placeholder="Paste or type document content here..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="documentTags">Tags (comma-separated):</label>
+                        <input type="text" id="documentTags" placeholder="personal, work, confidential, etc.">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        <span class="material-icons">add</span>
+                        Add Document
+                    </button>
+                </form>
+            </div>
+
+            <!-- Existing Documents -->
+            <div class="section">
+                <h2>
+                    <span class="material-icons">folder</span>
+                    Your Documents
+                </h2>
+                
+                <div class="loading" id="documentsLoading">
+                    <div class="spinner"></div>
+                    <p>Loading documents...</p>
+                </div>
+
+                <div class="documents-grid" id="documentsGrid">
+                    <!-- Documents will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="documents.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Model Training - PhishGuard 360</title>
+
+    <!-- Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <link rel="stylesheet" href="training.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="header-title">
+                <img src="../assets/logo.png" class="logo-img" alt="PhishGuard 360">
+                <div>
+                    <h1>Model Training Center</h1>
+                    <p>Fine-tune Layer 2 models with your data for enhanced threat detection</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Navigation -->
+        <div class="nav-buttons">
+            <button class="nav-btn" onclick="goToDashboard()">
+                <span class="material-icons">dashboard</span>
+                Dashboard
+            </button>
+            <button class="nav-btn" onclick="goToDocuments()">
+                <span class="material-icons">description</span>
+                Documents
+            </button>
+            <button class="nav-btn" onclick="goToProfile()">
+                <span class="material-icons">person</span>
+                Profile
+            </button>
+        </div>
+        
+        <!-- Training Statistics -->
+        <div class="training-section">
+            <h2 class="section-title">
+                <span class="material-icons">analytics</span>
+                Training Data Statistics
+            </h2>
+            
+            <div class="stats-grid">
+                <div class="stat-card" id="totalSamplesCard">
+                    <div class="stat-number" id="totalSamples">-</div>
+                    <div class="stat-label">Total Samples</div>
+                </div>
+                <div class="stat-card" id="phishingSamplesCard">
+                    <div class="stat-number" id="phishingSamples">-</div>
+                    <div class="stat-label">Phishing Samples</div>
+                </div>
+                <div class="stat-card" id="legitimateSamplesCard">
+                    <div class="stat-number" id="legitimateSamples">-</div>
+                    <div class="stat-label">Legitimate Samples</div>
+                </div>
+                <div class="stat-card" id="uniqueUsersCard">
+                    <div class="stat-number" id="uniqueUsers">-</div>
+                    <div class="stat-label">Contributing Users</div>
+                </div>
+            </div>
+            
+            <div id="statusMessage" class="status-message"></div>
+        </div>
+        
+        <!-- Training Requirements -->
+        <div class="training-section">
+            <h2 class="section-title">
+                <span class="material-icons">checklist</span>
+                Training Requirements
+            </h2>
+            
+            <div class="requirements-list" id="requirementsList">
+                <div class="requirement" id="req-min-samples">
+                    <span class="material-icons">help</span>
+                    <span>Minimum 100 total samples</span>
+                </div>
+                <div class="requirement" id="req-min-per-class">
+                    <span class="material-icons">help</span>
+                    <span>Minimum 20 samples per class</span>
+                </div>
+                <div class="requirement" id="req-min-classes">
+                    <span class="material-icons">help</span>
+                    <span>At least 2 classes (phishing & legitimate)</span>
+                </div>
+                <div class="requirement" id="req-data-quality">
+                    <span class="material-icons">help</span>
+                    <span>Good data quality and balance</span>
+                </div>
+            </div>
+            
+            <div style="text-align: center;">
+                <button class="btn" id="startTrainingBtn" onclick="startTraining()" disabled>
+                    <span class="material-icons">play_arrow</span>
+                    Start Model Training
+                </button>
+                <button class="btn secondary" onclick="refreshTrainingData()">
+                    <span class="material-icons">refresh</span>
+                    Refresh Data
+                </button>
+            </div>
+        </div>
+        
+        <!-- Training Progress -->
+        <div class="training-section" id="trainingProgressSection" style="display: none;">
+            <h2 class="section-title">
+                <span class="material-icons">trending_up</span>
+                Training Progress
+            </h2>
+            
+            <div class="training-progress">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                    <strong id="trainingStatus">Initializing...</strong>
+                    <span id="trainingProgress">0%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <div style="color: #718096; font-size: 0.9rem; margin-top: 5px;" id="trainingETA">
+                    Estimated time remaining: Calculating...
+                </div>
+            </div>
+            
+            <div class="training-log" id="trainingLog"></div>
+            
+            <div style="text-align: center; margin-top: 20px;">
+                <button class="btn secondary" onclick="stopTraining()" id="stopTrainingBtn">
+                    <span class="material-icons">stop</span>
+                    Stop Training
+                </button>
+            </div>
+        </div>
+        
+        <!-- Data Preview -->
+        <div class="training-section">
+            <h2 class="section-title">
+                <span class="material-icons">preview</span>
+                Training Data Preview
+            </h2>
+            
+            <div id="dataPreview" class="data-preview">
+                <div style="text-align: center; padding: 20px; color: #718096;">
+                    <div class="loading"></div>
+                    <p style="margin-top: 10px;">Loading training data preview...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="training.js"></script>
+</body>
+</html>
